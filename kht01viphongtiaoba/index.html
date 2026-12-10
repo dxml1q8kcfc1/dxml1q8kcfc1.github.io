@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kht01vip红挑_kht01vip红挑品牌甄选_红挑精品会员服务</title>
+<meta name="description" content="kht01vip红挑是专注精品甄选与会员服务的品牌平台，提供红挑严选好物、会员权益、选购指南与最新资讯，让每一次挑选更可靠、更省心。">
+<meta name="keywords" content="kht01vip红挑,红挑,精品甄选,会员服务,红挑好物">
+<link rel="canonical" href="https://www.kht01vip-hongtiao.com/">
+<meta property="og:title" content="kht01vip红挑_红挑精品甄选与会员服务平台">
+<meta property="og:description" content="kht01vip红挑：以严选标准打磨每一件好物，以会员服务陪伴每一次挑选。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c8443c;
+  --brand-deep:#8f2a26;
+  --brand-soft:#f6e3e1;
+  --accent:#2f6f6b;
+  --accent-soft:#e2efed;
+  --ink:#1f2430;
+  --ink-2:#4a5260;
+  --line:#e3e0dc;
+  --bg:#faf7f4;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(31,36,48,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.5em 1em;border-radius:8px;z-index:99;box-shadow:var(--shadow)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,247,244,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:inline-flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),#e28a5a);
+  display:inline-block;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  color:var(--ink-2);font-size:.94rem;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media (max-width:820px){
+  .nav{display:none;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:.5rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column}
+  .nav a{padding:.7rem .5rem}
+  .nav-toggle{display:inline-block}
+  .header-inner{flex-wrap:wrap}
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(200,68,60,.16),transparent 60%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  padding:clamp(2rem,6vw,4.5rem) 0 clamp(1.6rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero .kicker{
+  display:inline-block;background:var(--accent-soft);color:#1f5a56;
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(200,68,60,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(47,111,107,.5);outline-offset:2px}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats small{color:var(--ink-2);font-size:.85rem}
+@media (max-width:820px){.hero-grid{grid-template-columns:1fr}}
+
+/* Section base */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.6rem}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+.sec-head h2{margin-top:.3rem}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8cfc9}
+.card h3{margin-bottom:.4rem;color:var(--ink)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.4rem}
+.pill{display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;background:var(--accent-soft);color:#245c58;margin-bottom:.6rem}
+
+/* Filter / search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.no-result{display:none;color:var(--ink-2);font-size:.95rem;padding:.6rem 0}
+.no-result.show{display:block}
+.pick-card figure{margin:0 0 .8rem;border-radius:10px;overflow:hidden;background:var(--brand-soft)}
+.pick-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.pick-card:hover img{transform:scale(1.05)}
+.card-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.7rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#fbf4f2;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--brand-soft);padding-left:1.2rem}
+.timeline li{position:relative;padding-bottom:1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.68rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.timeline h3{margin:.15rem 0 .3rem}
+.timeline p{color:var(--ink-2);font-size:.95rem;margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-a.open{display:block}
+
+/* Quote / CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#d06a45 100%);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .9fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);margin:0}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* Footer */
+.site-footer{background:#232833;color:#cfd3db;padding:2.4rem 0 1.2rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#cfd3db}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;color:#9aa2ae;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* Toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#232833;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,24,32,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  float:right;background:none;border:0;font-size:1.4rem;line-height:1;color:var(--ink-2);cursor:pointer;
+}
+.modal-close:focus-visible{outline:2px solid var(--brand)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;display:none;align-items:center;justify-content:center;
+  box-shadow:var(--shadow);z-index:60;
+}
+#toTop.show{display:flex}
+#toTop:focus-visible{outline:2px solid var(--brand)}
+@media (max-width:520px){body{font-size:15.5px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.kht01vip-hongtiao.com/#org",
+      "name":"kht01vip红挑",
+      "alternateName":"红挑",
+      "url":"https://www.kht01vip-hongtiao.com/",
+      "description":"kht01vip红挑是专注精品甄选与会员服务的品牌平台，提供红挑严选好物、会员权益与选购指南。",
+      "foundingDate":"2019-05-20",
+      "slogan":"挑得更准，过得更好"
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.kht01vip-hongtiao.com/#site",
+      "url":"https://www.kht01vip-hongtiao.com/",
+      "name":"kht01vip红挑",
+      "publisher":{"@id":"https://www.kht01vip-hongtiao.com/#org"},
+      "inLanguage":"zh-CN"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="kht01vip红挑 首页">kht01vip红挑</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#selection">甄选好物</a></li>
+        <li><a href="#membership">会员权益</a></li>
+        <li><a href="#standards">甄选标准</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">精品甄选 · 会员服务</span>
+        <h1><span>kht01vip红挑</span>，把挑选这件事做得更专业</h1>
+        <p class="lead">从一件日常小物到一套家居好物，kht01vip红挑坚持以统一标准筛选、以真实体验验证，再用会员服务把选品经验沉淀下来，让每一次挑选都有据可依。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">查看红挑甄选</a>
+          <a class="btn btn-ghost" href="#membership">了解会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><small>在册甄选单品</small></div>
+          <div><b>36 项</b><small>红挑甄选细项</small></div>
+          <div><b>7 年</b><small>选品经验沉淀</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=70" alt="kht01vip红挑甄选展台上的精品好物陈列" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BRAND</span>
+        <h2>关于 kht01vip红挑</h2>
+        <p>红挑不是货架上最热闹的名字，而是那个愿意替你先试一遍的人。品牌自 2019 年起步，从一份小型的口碑清单开始，逐步建立起覆盖家用、出行、餐厨与个护的甄选体系。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>以标准取代感觉</h3>
+          <p>kht01vip红挑为每一类目设定可量化的甄选细则，从材质、耐用度到售后响应，逐项打分后再决定是否上架，避免只凭包装与热度做判断。</p>
+        </article>
+        <article class="card">
+          <h3>以体验支撑结论</h3>
+          <p>红挑的选品团队会在真实生活场景中试用产品，记录使用过程中的细节与不足。只有通过长周期体验的品类，才会进入会员优先推荐名单。</p>
+        </article>
+        <article class="card">
+          <h3>以服务延续价值</h3>
+          <p>挑选不是一次性的动作。kht01vip红挑通过会员档案、使用提醒与复选建议，让好物在被长期使用的过程中持续证明自己的价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="selection">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SELECTION</span>
+        <h2>红挑甄选好物</h2>
+        <p>按使用场景分类浏览，也可以通过搜索或标签快速定位。每张卡片都标注了红挑的甄选理由，方便你判断它是否适合自己。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索好物名称或甄选关键词，如 保温、收纳" aria-label="搜索红挑甄选好物">
+        </div>
+        <div class="chips" role="group" aria-label="按类别筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="家用" aria-pressed="false">家用</button>
+          <button class="chip" data-filter="出行" aria-pressed="false">出行</button>
+          <button class="chip" data-filter="餐厨" aria-pressed="false">餐厨</button>
+          <button class="chip" data-filter="个护" aria-pressed="false">个护</button>
+        </div>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的红挑好物，试试换个关键词或选择「全部」。</p>
+
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card pick-card" data-cat="家用" data-keywords="保温 家居 冬季">
+          <figure><img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=800&q=65" alt="红挑甄选的日用保温壶在木质桌面上的实拍" loading="lazy" width="800" height="500"></figure>
+          <span class="pill">家用</span>
+          <h3>红挑·恒温日用壶</h3>
+          <p>甄选理由：六小时保温实测温差小于三度，壶口结构易清洗，适合家庭日常与办公室场景。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">128</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card pick-card" data-cat="出行" data-keywords="收纳 旅行 轻量">
+          <figure><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=65" alt="红挑甄选的轻量出行收纳背包细节展示" loading="lazy" width="800" height="500"></figure>
+          <span class="pill">出行</span>
+          <h3>红挑·轻旅收纳包</h3>
+          <p>甄选理由：分区设计经过多次打样调整，单包重量控制在三百克以内，短途出行不占空间。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">96</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card pick-card" data-cat="餐厨" data-keywords="餐厨 铸铁 锅具">
+          <figure><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=65" alt="红挑甄选的餐厨锅具在开放式厨房中的使用场景" loading="lazy" width="800" height="500"></figure>
+          <span class="pill">餐厨</span>
+          <h3>红挑·厚壁铸铁锅</h3>
+          <p>甄选理由：锅壁厚度均匀，导热稳定，适合需要长时间小火慢煮的家庭厨房。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">173</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card pick-card" data-cat="个护" data-keywords="个护 温和 清洁">
+          <figure><img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=65" alt="红挑甄选的温和个护清洁用品摆放在浴室台面" loading="lazy" width="800" height="500"></figure>
+          <span class="pill">个护</span>
+          <h3>红挑·温和洁面套装</h3>
+          <p>甄选理由：成分表简洁，泡沫细腻易冲净，换季时使用感受稳定，适合日常清洁节奏。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">214</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card pick-card" data-cat="家用" data-keywords="照明 家居 阅读">
+          <figure><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=65" alt="红挑甄选的阅读台灯在书桌上的柔和照明效果" loading="lazy" width="800" height="500"></figure>
+          <span class="pill">家用</span>
+          <h3>红挑·无频闪阅读灯</h3>
+          <p>甄选理由：多档色温可调，低亮度下仍保持稳定输出，长时间阅读不易产生视觉疲劳。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">142</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card pick-card" data-cat="出行" data-keywords="出行 便携 咖啡">
+          <figure><img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=800&q=65" alt="红挑甄选的便携咖啡器具在户外露营场景中" loading="lazy" width="800" height="500"></figure>
+          <span class="pill">出行</span>
+          <h3>红挑·便携咖啡器具</h3>
+          <p>甄选理由：结构简单易清洁，配件可拆装收纳，适合通勤与短途露营时使用。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">88</span></button>
+            <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="membership">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">MEMBER</span>
+        <h2>kht01vip红挑会员权益</h2>
+        <p>会员体系围绕「选得准、用得久、问得到」三件事设计，不做复杂等级，只把真正有用的服务放在明面上。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>优先甄选通知</h3>
+          <p>新品通过红挑甄选流程后，会员会先收到品类与适配场景说明，再决定是否关注，减少无效信息的打扰。</p>
+        </article>
+        <article class="card">
+          <h3>使用周期提醒</h3>
+          <p>针对有替换周期的品类，会员档案会记录使用起点，并在合适的时间给出复选建议，避免过早或过晚更换。</p>
+        </article>
+        <article class="card">
+          <h3>一对一挑选咨询</h3>
+          <p>当你在多个方向之间犹豫时，可以向红挑顾问描述使用场景与预算，获得基于甄选记录的具体建议。</p>
+        </article>
+        <article class="card">
+          <h3>售后协同跟进</h3>
+          <p>涉及退换与维修的问题，会员可通过专属通道提交，红挑协助对接并跟踪处理进度直至闭环。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem">
+        <button class="btn btn-primary" id="joinBtn">申请会员体验</button>
+        <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="standards">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">STANDARD</span>
+        <h2>红挑甄选标准</h2>
+        <p>标准是红挑最核心的资产。我们把模糊的「好不好用」拆成可以逐项确认的问题，再据此决定一件产品是否值得进入推荐清单。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="pill">第一层</span>
+          <h3>基础安全与合规</h3>
+          <p>核对材质说明、执行标准与必要检测信息，确保产品在正常使用范围内安全可靠，这是所有后续评估的前提。</p>
+        </article>
+        <article class="card">
+          <span class="pill">第二层</span>
+          <h3>真实场景耐用度</h3>
+          <p>在家庭、通勤与出差等场景中连续使用，记录结构松动、涂层磨损与清洁难度等细节，形成可对比的体验记录。</p>
+        </article>
+        <article class="card">
+          <span class="pill">第三层</span>
+          <h3>长期服务可获得性</h3>
+          <p>评估配件供应、维修渠道与响应速度，判断这件产品在三到五年后是否仍能被妥善维护，而不只是当下好用。</p>
+        </article>
+      </div>
+      <div class="timeline" style="margin-top:1.8rem">
+        <li>
+          <time>立项</time>
+          <h3>明确品类与使用场景</h3>
+          <p>先确定要解决什么问题，再决定看哪些产品，避免被参数与促销节奏带着走。</p>
+        </li>
+        <li>
+          <time>初筛</time>
+          <h3>资料核验与样品体验</h3>
+          <p>对候选产品做资料核对，并在真实环境中完成不少于四周的使用记录。</p>
+        </li>
+        <li>
+          <time>复评</time>
+          <h3>多角色交叉打分</h3>
+          <p>由不同使用习惯的评审分别打分，取争议项复议，形成最终甄选结论。</p>
+        </li>
+        <li>
+          <time>上架</time>
+          <h3>撰写甄选理由与适配建议</h3>
+          <p>把优点、限制和适合人群写清楚，让选择建立在完整信息之上。</p>
+        </li>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS</span>
+        <h2>品牌动态与选品观察</h2>
+        <p>记录红挑在甄选过程中遇到的判断与取舍，也分享与生活方式相关的小型观察。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="pill">选品手记</span>
+          <h3>为什么红挑坚持长周期体验</h3>
+          <p>很多问题不会在开箱时出现。红挑把体验周期拉长，是为了看清产品在第二个月、第三个月是否依旧顺手。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">57</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill">品牌动态</span>
+          <h3>红挑甄选细则完成年度更新</h3>
+          <p>本次更新细化了餐厨与个护两个类目的评分项，新增清洁难度与配件可获得性两项观察指标。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">43</span></button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill">用户故事</span>
+          <h3>一次换季整理带来的复选思路</h3>
+          <p>来自会员的整理记录显示，先归类再决定替换顺序，往往比一次性大采购更接近真实需求。</p>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢 <span class="num">72</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>让下一次挑选，从红挑开始</h2>
+          <p>告诉我们你的使用场景，红挑会用已有的甄选记录，帮你把选择范围缩小到真正合适的那几件。</p>
+        </div>
+        <div>
+          <button class="btn btn-ghost" id="ctaJoin">加入红挑会员</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于 kht01vip红挑的甄选方式与会员服务，这里整理了几个常被问到的问题。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">红挑甄选和普通推荐有什么区别？</button>
+        <div class="faq-a"><p>红挑甄选以统一细则评估产品，并保留长周期体验记录。推荐理由会同时写明优点与限制，而不是只强调卖点。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员权益需要额外付费吗？</button>
+        <div class="faq-a"><p>基础权益免费开放，包含甄选通知与常见问题咨询。涉及一对一深度咨询与售后协同的部分，会以会员体验名额的形式分批开放。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">红挑的选品多久更新一次？</button>
+        <div class="faq-a"><p>新品按季度集中复评，日常则以补充记录的方式更新。已经上架的产品若在后续使用中发现问题，会被移出推荐清单。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何反馈使用中遇到的问题？</button>
+        <div class="faq-a"><p>可通过会员通道提交具体场景与问题描述，红挑会在核实后更新对应的甄选记录，并协助对接后续处理。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>kht01vip红挑</h3>
+        <p>专注精品甄选与会员服务的品牌平台。以标准取代感觉，以体验支撑结论，让每一次挑选都有据可依。</p>
+        <p style="color:#9aa2ae;font-size:.85rem">本站内容用于品牌展示与甄选方法说明。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#selection">甄选好物</a></li>
+          <li><a href="#membership">会员权益</a></li>
+          <li><a href="#standards">甄选标准</a></li>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li><a href="#membership">会员咨询通道</a></li>
+          <li><a href="#standards">甄选标准说明</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 kht01vip红挑 · 红挑甄选</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">红挑会员体验申请</h3>
+    <p>填写你的常用场景与关注品类，红挑会据此安排后续的甄选通知与咨询名额。当前为展示页面，提交后将由红挑顾问跟进。</p>
+    <p style="margin-bottom:0"><a href="#membership">返回会员权益说明</a></p>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  if(navToggle&&siteNav){
+    navToggle.addEventListener('click',function(){
+      var open=siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+      navToggle.textContent=open?'关闭':'菜单';
+    });
+    siteNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=820){
+          siteNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent='菜单';
+        }
+      });
+    });
+  }
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#pickGrid .pick-card');
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var catOK=activeCat==='all'||cat===activeCat;
+      var qOK=!q||text.indexOf(q)>-1;
+      var show=catOK&&qOK;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(num.textContent,10)||0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.innerHTML='♡ 喜欢 <span class="num">'+(n-1)+'</span>';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.innerHTML='♥ 已喜欢 <span class="num">'+(n+1)+'</span>';
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var a=q.nextElementSibling;
+      if(a)a.classList.toggle('open',!expanded);
+    });
+  });
+
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  ['joinBtn','ctaJoin'].forEach(function(id){
+    var el=document.getElementById(id);
+    if(el)el.addEventListener('click',openModal);
+  });
+  modalClose.addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();});
+
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+      }else{
+        showToast('链接地址：'+url);
+      }
+    });
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
